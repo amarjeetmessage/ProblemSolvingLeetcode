@@ -421,6 +421,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1927-sum-game](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1927-sum-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
@@ -669,6 +670,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1872-stone-game-viii](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1872-stone-game-viii/) | Hard |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
