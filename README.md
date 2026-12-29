@@ -200,6 +200,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3525-find-x-value-of-array-ii](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3525-find-x-value-of-array-ii/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3546-equal-sum-grid-partition-i](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -534,6 +535,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
@@ -693,6 +695,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3524-find-x-value-of-array-i/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -739,6 +742,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0645-set-mismatch](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/0645-set-mismatch/) | Easy |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
@@ -1227,6 +1231,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0473-matchsticks-to-square](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/0473-matchsticks-to-square/) | Medium |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1236,6 +1241,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Amarjeetbtechcse/ProblemSolvingLeetcode/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
